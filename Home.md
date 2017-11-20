@@ -18,8 +18,8 @@ CREATE user rustard_u with password 'password';
 grant all privileges on database rustard to rustard_u;
 
 then go to a python prompt:
->>> from app import db
->>> db.create_all()
+`>>> from app import db`
+`>>> db.create_all()`
 
 That should build your initial tables as outlined in the sqlalchemy models
 
